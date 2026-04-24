@@ -1,0 +1,8 @@
+[package]
+name = "k1-spl-to-fsbl"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+rsa = "0.9.10"
+sha2 = { version = "0.10", features = ["oid"] }
