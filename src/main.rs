@@ -28,7 +28,7 @@ const KEY_NAMES: [(&[u8], u32); 4] = [
     (b"rootfs", 3),
 ];
 const KEYTABLE_NAME_BYTES: usize = 16; // size of each key_name field
-const KEYDATA_RESERVED: usize = 320; // keydata 中部的保留区长度
+const KEYDATA_RESERVED: usize = 320; // size of keydata reserved
 const KEYDATA_TAIL_PAD: usize = 40; // size of keydata tail padding
 const OEM_KEY_BYTES: usize = RSA2048_BYTES * 4 + 1024; // total size of oem_key block (2048)
 const POST_CERT_PAD: usize = 992; // size of padding between cert0 and header1
